@@ -1,17 +1,34 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0891B2,100:10B981&height=220&section=header&text=Min%20Seok%20Lee&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Biomedical%20AI%20Researcher%20%7C%20Biosignal%20Processing%20%7C%20NeuroAI&descAlignY=57&descSize=18"/>
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0891B2,100:10B981&height=220&section=header&text=Min%20Seok%20Lee&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Biomedical%20AI%20%7C%20Biosignal%20Processing%20%7C%20NeuroAI&descAlignY=57&descSize=18"
+  alt="Min Seok Lee profile header"
+/>
 
 <div align="center">
 
-### Biomedical AI Researcher
+<h3>Biomedical AI Researcher</h3>
 
-**M.S./Ph.D. Integrated Student**  
-NeuroAI Lab · Kwangwoon University
+<p>
+  <b>M.S./Ph.D. Integrated Student</b><br>
+  NeuroAI Lab · Kwangwoon University
+</p>
 
-<br>
+<p>
+  Developing reliable and interpretable AI for physiological signals,<br>
+  wearable sensing, and real-world healthcare applications.
+</p>
 
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=uQDaKE4AAAAJ&hl=en)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--1502--3443-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-1502-3443)
-[![NeuroAI Lab](https://img.shields.io/badge/NeuroAI-Lab-7C3AED?style=for-the-badge&logo=google-scholar&logoColor=white)](https://sites.google.com/view/neuroailab/home)
+<p>
+  <a href="https://scholar.google.com/citations?user=uQDaKE4AAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
+  </a>
+  <a href="https://orcid.org/0009-0002-1502-3443">
+    <img src="https://img.shields.io/badge/ORCID-0009--0002--1502--3443-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
+  </a>
+  <a href="https://sites.google.com/view/neuroailab/home">
+    <img src="https://img.shields.io/badge/NeuroAI-Lab-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NeuroAI Lab"/>
+  </a>
+</p>
 
 </div>
 
@@ -19,41 +36,59 @@ NeuroAI Lab · Kwangwoon University
 
 ## About Me
 
-I am an M.S./Ph.D. integrated student at the **NeuroAI Lab, Kwangwoon University**.
+I am an M.S./Ph.D. integrated student at the
+**NeuroAI Lab, Kwangwoon University**, working at the intersection of
+biomedical signal processing and artificial intelligence.
 
-My research focuses on developing intelligent and reliable AI systems from
+My research focuses on extracting meaningful and reliable information from
 physiological signals, including **EEG, ECG, PPG, GSR, and remote PPG**.
 
-I am particularly interested in graph-based representation learning,
-physiological foundation models, multimodal healthcare AI, and real-time
-biosignal analysis using wearable and non-contact sensors.
+I am particularly interested in:
+
+- Graph-based representation learning for physiological signals
+- Physiological foundation models and transfer learning
+- Multimodal and wearable healthcare AI
+- Non-contact physiological sensing
+- Real-time and personalized health monitoring
+
+<br>
+
+<div align="center">
+
+### Physiological Signals → Representation Learning → State Estimation → Healthcare Intelligence
+
+</div>
 
 ---
 
-## Research Areas
+## Research Focus
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 NeuroAI
+<h3>🧠 NeuroAI & Biosignal Learning</h3>
 
-- EEG-based emotion recognition
-- Graph neural networks
-- Sparse graph representation learning
-- Brain connectivity analysis
-- Affective computing
+<ul>
+  <li>EEG-based emotion recognition</li>
+  <li>ECG arrhythmia detection</li>
+  <li>Graph neural networks and sparse learning</li>
+  <li>Foundation models and transfer learning</li>
+  <li>Multimodal biosignal representation learning</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### ❤️ Biomedical AI
+<h3>⌚ Craving & Wearable AI</h3>
 
-- ECG arrhythmia detection
-- PPG and GSR analysis
-- Physiological foundation models
-- Multimodal biosignal fusion
-- Healthcare machine learning
+<ul>
+  <li>Alcohol craving biomarker discovery</li>
+  <li>Wearable PPG and EDA/GSR analysis</li>
+  <li>Real-time craving state estimation</li>
+  <li>Motion-robust physiological modeling</li>
+  <li>Uncertainty-aware state assessment</li>
+</ul>
 
 </td>
 </tr>
@@ -61,22 +96,28 @@ biosignal analysis using wearable and non-contact sensors.
 <tr>
 <td width="50%" valign="top">
 
-### 🎥 Non-contact Sensing
+<h3>🎥 Contactless Cardiovascular AI</h3>
 
-- Remote photoplethysmography
-- Facial-video physiological sensing
-- Non-contact heart rate estimation
-- Video-based blood pressure estimation
+<ul>
+  <li>Remote photoplethysmography</li>
+  <li>Video-based blood pressure estimation</li>
+  <li>Facial-video physiological sensing</li>
+  <li>Inter-ROI temporal and phase modeling</li>
+  <li>Non-contact vital-sign monitoring</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### ⌚ Wearable Intelligence
+<h3>🤖 Multimodal Human-Centered AI</h3>
 
-- Real-time physiological monitoring
-- Wearable biosignal processing
-- Behavioral state recognition
-- Personalized healthcare AI
+<ul>
+  <li>Biosignal, speech, text, and video fusion</li>
+  <li>Interactive affective AI agents</li>
+  <li>LLM-integrated healthcare AI</li>
+  <li>Robust learning with missing modalities</li>
+  <li>Interpretable and uncertainty-aware AI</li>
+</ul>
 
 </td>
 </tr>
@@ -84,36 +125,14 @@ biosignal analysis using wearable and non-contact sensors.
 
 ---
 
-## Current Research
+## Ongoing Research
 
-### NeuroTruth
-
-A multimodal healthcare AI system for monitoring craving-related states
-using wearable physiological signals and an uncertainty-aware
-conversational agent.
-
-`Wearable AI` `PPG` `GSR` `Multimodal AI` `Conversational AI`
-
-### Video-based Blood Pressure Estimation
-
-Non-contact blood pressure estimation from facial videos using remote PPG,
-deep representation learning, and physiological foundation models.
-
-`rPPG` `Computer Vision` `Blood Pressure` `Foundation Model`
-
-### ECG Foundation Models
-
-Transfer learning with pretrained physiological models for atrial
-fibrillation and atrial flutter detection from single-lead ECG recordings.
-
-`ECG` `Foundation Model` `Transfer Learning` `Arrhythmia Detection`
-
-### Sparse EEG Graph Learning
-
-Interpretable EEG emotion recognition using structured sparse graph neural
-networks that identify meaningful channel-level relationships.
-
-`EEG` `Graph Neural Network` `Sparse Learning` `Emotion Recognition`
+| Research Project | Description | Main Topics |
+|:---|:---|:---|
+| **NeuroTruth** | A multimodal healthcare AI system for real-time craving-state estimation using wearable physiological signals. The system combines biosignal-based prediction, uncertainty assessment, state confirmation, and a safety-aware conversational agent. | Wearable Biosignals · Craving Estimation · Uncertainty-Aware AI · Conversational Agent |
+| **Video-based Blood Pressure Estimation** | Non-contact systolic and diastolic blood pressure estimation from facial videos using remote PPG representations and graph-based modeling of temporal and phase relationships across facial regions. | rPPG · Blood Pressure · Complex-Valued GNN · Inter-ROI Phase |
+| **Alcohol Craving Biomarker Discovery** | Identification and analysis of physiological biomarkers associated with alcohol craving using multimodal EEG, ECG, PPG, and EDA signals acquired during craving-induction experiments. | EEG · ECG · PPG · EDA · Biomarker Analysis |
+| **Multimodal Affective AI Agent — AI Seoul Tech** | Development of an interactive human-centered AI agent that integrates physiological signals, speech, text, and video with foundation models and LLMs to understand users’ emotional and health-related states and provide interpretable, uncertainty-aware responses. | Multimodal AI · Foundation Models · LLM Agent · Explainable AI |
 
 ---
 
@@ -121,28 +140,45 @@ networks that identify meaningful channel-level relationships.
 
 ### Journal Article
 
-**Enhancing EEG-based Emotion Recognition Using Sparse Dynamic Graph CNN with ℓ₂,₁-norm**
+**Enhancing EEG-Based Emotion Recognition Using Sparse Dynamic Graph CNN With ℓ₂,₁-Norm**
 
-Min Seok Lee, Dae Hyeon Kim, and Young-Seok Choi  
-*IEEE Sensors Journal*, 2025
+**Min Seok Lee**, Dae Hyeon Kim, and Young-Seok Choi  
+*IEEE Sensors Journal*, Vol. 25, No. 22, 2025
 
+This study introduces structured sparsity into a dynamic graph convolutional
+network to learn interpretable and efficient connectivity patterns for
+EEG-based emotion recognition.
+
+[![IEEE Xplore](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11195977)
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FJSEN.2025.3616343-0B7285?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1109/JSEN.2025.3616343)
+
+<br>
 
 ### Conference Paper
 
-**Transfer Learning with a Pretrained Foundation Model for Atrial Fibrillation and Flutter Detection on Single-Lead ECG**
+**Transfer Learning With a Pretrained Foundation Model for Atrial Fibrillation and Flutter Detection on Single-Lead ECG**
 
-Min Seok Lee and Young-Seok Choi  
-*International Technical Conference on Circuits/Systems, Computers and Communications*, 2025
+**Min Seok Lee** and Young-Seok Choi  
+*The 40th International Technical Conference on Circuits/Systems,  
+Computers and Communications (ITC-CSCC)*, 2025
 
-> Additional publications are available on my
+This study investigates transfer learning with a pretrained physiological
+foundation model for detecting atrial fibrillation and atrial flutter from
+single-lead ECG recordings across multiple datasets.
+
+[![IEEE Xplore](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11137575)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FITC--CSCC66376.2025.11137575-0B7285?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1109/ITC-CSCC66376.2025.11137575)
+
+<br>
+
+> A complete publication list is available on my
 > [Google Scholar profile](https://scholar.google.com/citations?user=uQDaKE4AAAAJ&hl=en).
 
 ---
 
 ## Technical Skills
 
-### Artificial Intelligence
+### Artificial Intelligence and Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -156,46 +192,77 @@ Min Seok Lee and Young-Seok Choi
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![NVIDIA](https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![NVIDIA CUDA](https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-### Biomedical Signals
+### Physiological Signals
 
 ![EEG](https://img.shields.io/badge/EEG-Brain%20Signals-7C3AED?style=flat-square)
 ![ECG](https://img.shields.io/badge/ECG-Cardiac%20Signals-E11D48?style=flat-square)
 ![PPG](https://img.shields.io/badge/PPG-Optical%20Pulse-DC2626?style=flat-square)
 ![GSR](https://img.shields.io/badge/GSR-Electrodermal%20Activity-0891B2?style=flat-square)
 ![rPPG](https://img.shields.io/badge/rPPG-Contactless%20Sensing-059669?style=flat-square)
+![HRV](https://img.shields.io/badge/HRV-Heart%20Rate%20Variability-EF4444?style=flat-square)
+
+### Research Topics
+
+![Graph Neural Networks](https://img.shields.io/badge/Graph%20Neural%20Networks-6366F1?style=flat-square)
+![Foundation Models](https://img.shields.io/badge/Foundation%20Models-8B5CF6?style=flat-square)
+![Transfer Learning](https://img.shields.io/badge/Transfer%20Learning-0EA5E9?style=flat-square)
+![Multimodal AI](https://img.shields.io/badge/Multimodal%20AI-14B8A6?style=flat-square)
+![Wearable AI](https://img.shields.io/badge/Wearable%20AI-10B981?style=flat-square)
 
 ---
 
 ## Research Vision
 
-> Developing AI systems that transform complex physiological signals into
-> meaningful, reliable, and clinically useful information.
+<div align="center">
+
+> **Developing AI systems that transform complex physiological signals into  
+> meaningful, reliable, and clinically useful information.**
+
+</div>
 
 My long-term goal is to bridge **biosignal processing**, **artificial
 intelligence**, and **real-world healthcare applications** through robust,
 interpretable, and personalized AI.
 
+I aim to develop models that perform well not only in controlled experiments,
+but also under practical conditions involving individual differences,
+sensor variability, motion artifacts, and limited labeled data.
+
 ---
 
-## Connect
+## Academic Profiles
 
 <div align="center">
 
-[![Google Scholar](https://img.shields.io/badge/View%20My-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=uQDaKE4AAAAJ&hl=en)
-[![Lab Homepage](https://img.shields.io/badge/Visit-NeuroAI%20Lab-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sites.google.com/view/neuroailab/home)
-[![GitHub](https://img.shields.io/badge/GitHub-msl--AI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msl-AI)
+<a href="https://scholar.google.com/citations?user=uQDaKE4AAAAJ&hl=en">
+  <img src="https://img.shields.io/badge/View%20My-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
+</a>
+<a href="https://sites.google.com/view/neuroailab/home">
+  <img src="https://img.shields.io/badge/Visit-NeuroAI%20Lab-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NeuroAI Lab"/>
+</a>
+<a href="https://orcid.org/0009-0002-1502-3443">
+  <img src="https://img.shields.io/badge/ViewAI%20Lab-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NeuroAI-ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
+</a>
 
 <br><br>
 
-**NeuroAI Lab**  
-Department of Electronics and Communications Engineering  
+<b>NeuroAI Lab</b><br>
+Department of Electronics and Communications Engineering<br>
 Kwangwoon University · Seoul, Republic of Korea
+
+<br><br>
+
+Academic collaboration in biomedical AI and biosignal processing is welcome.
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:0891B2,100:2563EB&height=110&section=footer"/>
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:0891B2,100:2563EB&height=110&section=footer"
+  alt="Profile footer"
+/>
